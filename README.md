@@ -5,11 +5,11 @@ two independent public datasets — NASA satellite climate data and FAO cocoa
 production figures — to find out, and the answer turned out to be more
 interesting than I expected.
 
-*I'm from Cameroon, and cocoa is one of the country's main export crops, so I
+I'm from Cameroon, and cocoa is one of the country's main export crops, so I
 wanted to see for myself whether the "bad weather = bad harvest" story you
-often hear actually shows up in the data. *
+often hear actually shows up in the data. 
 
----
+
 
 ## The question
 
