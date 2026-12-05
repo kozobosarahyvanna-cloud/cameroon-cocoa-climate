@@ -7,8 +7,7 @@ interesting than I expected.
 
 *I'm from Cameroon, and cocoa is one of the country's main export crops, so I
 wanted to see for myself whether the "bad weather = bad harvest" story you
-often hear actually shows up in the data. (Replace this line with your own
-words before you share the project.)*
+often hear actually shows up in the data. *
 
 ---
 
